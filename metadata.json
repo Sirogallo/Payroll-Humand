@@ -1,0 +1,8 @@
+{
+  "name": "Humand Payroll Dashboard Argentina",
+  "description": "Un prototipo funcional de Dashboard de Nómina para el ecosistema Humand en Argentina, incluyendo gestión de legajos, wizard de liquidación y exportables AFIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
